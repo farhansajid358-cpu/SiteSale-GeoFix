@@ -519,12 +519,11 @@ body{padding-left:76px}
 .side-rail{position:fixed;left:0;top:0;bottom:0;width:76px;z-index:60;display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 0 18px;background:var(--bg);border-right:1px solid var(--line)}
 .side-rail .rail-brand{margin-bottom:10px}
 .side-rail .brand-mark{width:42px;height:42px;border-radius:12px}
-.rail-link{position:relative;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;color:var(--ink-2);flex:none}
+.rail-link{position:relative;width:62px;padding:7px 0 6px;border-radius:14px;display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--ink-2);flex:none;text-decoration:none}
+.rail-label{font-size:.62rem;font-weight:600;line-height:1;letter-spacing:.01em}
 .rail-link:hover{background:var(--lav-soft);color:var(--purple)}
 .rail-link.active{background:var(--lav);color:var(--purple)}
 .rail-link.rail-bottom{margin-top:auto}
-.rail-link::after{content:attr(data-label);position:absolute;left:calc(100% + 12px);top:50%;transform:translateY(-50%) translateX(-4px);background:var(--ink);color:#fff;font-size:.78rem;font-weight:600;line-height:1;padding:7px 11px;border-radius:999px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:70}
-.rail-link:hover::after,.rail-link:focus-visible::after{opacity:1;transform:translateY(-50%) translateX(0)}
 header .brand{display:none}
 .top-search{flex:1;display:flex;align-items:center;gap:10px;background:#efefef;border-radius:999px;padding:0 8px 0 16px;min-height:48px}
 .top-search svg{color:var(--muted);flex:none}
@@ -542,13 +541,14 @@ header .brand>span:last-child{display:none}
 <body>
 <nav class="side-rail" aria-label="Site navigation">
 <a class="rail-brand" href="https://sitesale-geofix.pages.dev/" aria-label="SiteSale GeoFix home"><span class="brand-mark" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span></a>
-<a class="rail-link" href="https://sitesale-geofix.pages.dev/" data-label="Home" aria-label="Home"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></a>
-<a class="rail-link active" href="https://sitesale-geofix.pages.dev/#tools" data-label="Tools" aria-label="Tools"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></a>
-<a class="rail-link" href="articles.html" data-label="Article" aria-label="Article"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></a>
-<a class="rail-link" href="how-to-check-website-visitors.html" data-label="Guide" aria-label="Guide"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg></a>
-<a class="rail-link" href="https://sitesale-geofix.pages.dev/#about" data-label="About" aria-label="About"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></a>
-<a class="rail-link" href="https://sitesale-geofix.pages.dev/#contact" data-label="Contact" aria-label="Contact"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg></a>
-<a class="rail-link rail-bottom" href="privacy-policy.html" data-label="Privacy Policy" aria-label="Privacy Policy"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></a>
+<a class="rail-link" href="https://sitesale-geofix.pages.dev/" data-label="Home" aria-label="Home"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg><span class="rail-label">Home</span></a>
+<a class="rail-link active" href="https://sitesale-geofix.pages.dev/#tools" data-label="Tools" aria-label="Tools"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg><span class="rail-label">Tools</span></a>
+<a class="rail-link" href="articles.html" data-label="Article" aria-label="Article"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><span class="rail-label">Article</span></a>
+<a class="rail-link" href="products.html" data-label="Products" aria-label="Products"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="rail-label">Products</span></a>
+<a class="rail-link" href="how-to-check-website-visitors.html" data-label="Guide" aria-label="Guide"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg><span class="rail-label">Guide</span></a>
+<a class="rail-link" href="https://sitesale-geofix.pages.dev/#about" data-label="About" aria-label="About"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span class="rail-label">About</span></a>
+<a class="rail-link" href="https://sitesale-geofix.pages.dev/#contact" data-label="Contact" aria-label="Contact"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg><span class="rail-label">Contact</span></a>
+<a class="rail-link rail-bottom" href="privacy-policy.html" data-label="Privacy Policy" aria-label="Privacy Policy"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span class="rail-label">Privacy</span></a>
 </nav>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PTWKNZC8"
@@ -714,6 +714,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <a href="https://sitesale-geofix.pages.dev/">Home</a>
 <a href="https://sitesale-geofix.pages.dev/#tools">Tools</a>
 <a href="articles.html">Article</a>
+<a href="products.html">Products</a>
 <a href="https://sitesale-geofix.pages.dev/#about">About</a>
 <a href="https://sitesale-geofix.pages.dev/#contact">Contact</a>
 <a href="https://sitesale-geofix.pages.dev/privacy-policy.html">Privacy Policy</a>
